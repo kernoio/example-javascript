@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+
+# OS
+Thumbs.db
+
+# SCIP index
+*.scip
+
+# Build output
+build/
+coverage/
+
+.kerno

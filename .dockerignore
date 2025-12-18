@@ -1,0 +1,13 @@
+.git
+.gitignore
+.idea
+*.iml
+node_modules
+*.scip
+Dockerfile
+.dockerignore
+README.md
+.env
+*.log
+coverage
+dist

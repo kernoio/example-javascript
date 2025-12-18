@@ -1,0 +1,39 @@
+{
+  "name": "@api/source-js",
+  "version": "0.0.0",
+  "description": "Example JavaScript Express API",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "dev": "node --watch src/main.js",
+    "lint": "eslint src/",
+    "prettier": "prettier --write '**/*.{js,json,md}'",
+    "prettier-check": "prettier --check '**/*.{js,json,md}'"
+  },
+  "private": true,
+  "prisma": {
+    "seed": "node prisma/seed.js",
+    "schema": "prisma/schema.prisma"
+  },
+  "dependencies": {
+    "@ngneat/falso": "^7.1.1",
+    "@prisma/client": "^4.16.1",
+    "axios": "^1.0.0",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "~4.18.1",
+    "express-jwt": "^8.4.1",
+    "jsonwebtoken": "^9.0.2",
+    "slugify": "^1.6.0"
+  },
+  "devDependencies": {
+    "eslint": "~8.48.0",
+    "eslint-config-prettier": "^9.0.0",
+    "prettier": "3.5.3",
+    "prisma": "^4.16.1",
+    "typescript": "^5.9.3"
+  }
+}
